@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Keziah Pendo Mutuku Portfolio</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+
+    <link rel="stylesheet" href="css/aos.css">
+
+    <link rel="stylesheet" href="css/ionicons.min.css">
+    
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/icomoon.css">
+    <link rel="stylesheet" href="css/style.css">
+
+
+
+<style>
+
+/*======================================
+//--//-->   ABOUT
+======================================*/
+
+.about-mf .box-shadow-full {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about-mf .about-img {
+  margin-bottom: 2rem;
+}
+
+.about-mf .about-img img {
+  margin-left: 10px;
+}
+
+
+.skill-mf .progress {
+  /* background-color: #cde1f8; */
+  margin: .5rem 0 1.2rem 0;
+  border-radius: 0;
+  height: .7rem;
+}
+
+.skill-mf .progress .progress-bar {
+  height: .7rem;
+  background-color: #ffa339;
+}
+
+
+/* Animation styles */
+#typing-animation {
+  position: relative;
+  font-size: 30px;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(20, end) infinite;
+}
+
+#typing-animation:before {
+  content: "";
+  /* position: absolute; */
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 100%;
+  background-color: #ccc;
+  animation: typing-cursor 0.5s ease-in-out infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes typing-cursor {
+  from {
+    width: 5px;
+  }
+  to {
+    width: 0;
+  }
+}
+
+
+/* project image zoom effect */
+
+.zoom-effect {
+  overflow: hidden;
+  transition: transform 0.3s ease-out;
+}
+
+.zoom-effect:hover {
+  transform: scale(1.1);
+}
+
+
+</style>
+<style>
+	#progress-container {
+    position: fixed ;
+    top: 0px;
+    left: 0;
+    width: 100%;
+    height: 15px;
+    z-index: 99990;
+    /* background: #f3f3f3; */
+}
+
+#progress-bar {
+    height: 53%;
+    width: 0;
+    background: linear-gradient(90deg, rgb(244, 140, 5) 0%, rgb(242, 201, 105) 50%, rgb(244, 190, 65) 100%);
+    box-shadow: 0 0 4px rgba(240, 156, 10, 0.7), 0 0 10px rgba(255, 255, 255, 0.7);
+    transition: width 0.09s ease-in-out;
+    border-radius: 10px;
+}
+</style>
+
+ 
+  </head>
+  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+
+	
+<div id="progress-container">
+	<div id="progress-bar"></div>
+  </div>
+
+  <script>
+		
+	window.addEventListener('scroll', function() {
+		const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+		const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+		const scrolled = (winScroll / height) * 100;
+		document.getElementById('progress-bar').style.width = scrolled + '%';
+	});
+	</script>
+	  
+	  
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
+	    <div class="container">
+	      <a class="navbar-brand" href="index.html">Keziah Pendo</a>
+	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+	        <span class="oi oi-menu"></span> Menu
+	      </button>
+
+	      <div class="collapse navbar-collapse" id="ftco-nav">
+	        <ul class="navbar-nav nav ml-auto">
+	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+	        </ul>
+	      </div>
+	    </div>
+	  </nav>
+	  <section id="home-section" class="hero">
+		  <div class="home-slider  owl-carousel">
+	       <div class="slider-item ">
+	      	<div class="overlay"></div>
+	         <div class="container">
+	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/1751069339389.jpg);">
+	          	 <div class="overlay"></div>
+	          	</div>
+		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+		          	<div class="text">
+		          		<span class="subheading">Hello!</span>
+			            <h1 class="mb-4 mt-3">I'm <span>Keziah Pendo Mutuku</span></h1>
+
+						<!-- Element to contain animated typing -->
+						<span id="typing-animation"></span>
+
+						<script>
+
+						// Initialize the typing animation
+						const typingAnimationElement = document.getElementById('typing-animation');
+
+						// Create an array of typing text
+						const typingTexts = [
+						'Student  ',
+						'Learner   ',
+						'Enthusiast  ',
+						'Human Resource Management Student  ',
+						"Aspiring HR Professional  ",
+						"Future HR Leader  ",
+						"JKHRSA President ",
+						];
+
+						// Create a function to display the typing animation for a given text
+						function playTypingAnimation(text) {
+						// Loop through each character and add it to the element
+						for (let i = 0; i < text.length; i++) {
+							setTimeout(() => {
+							typingAnimationElement.textContent += text[i];
+							}, i * 200); // Increase the delay to slow down the typing animation
+						}
+
+						// Once the animation is complete, reset the text and start over
+						setTimeout(() => {
+							typingAnimationElement.textContent = '';
+							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
+						}, text.length * 200);
+						}
+
+						// Start the typing animation loop
+						playTypingAnimation(typingTexts[0]);
+
+						</script>
+
+						<br>
+						<br>
+			            <h2>A Human Resource Management Student</h2>
+						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
+						<!-- <br> -->
+			            <p><a href="https://www.linkedin.com/in/keziahpendo/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BOo88iedBRC6qIczCJJWjqg%3D%3D" class="btn btn-primary py-3 px-4">LinkedIn</a> 
+							<a href="https://www.instagram.com/pendo.ski?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
+		            </div>
+		          </div>
+	        	</div>
+	        </div>
+	      </div>
+		</div>
+    </section>
+
+
+
+    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
+    	<div class="container">
+			<div class="row">
+				<div class="row d-flex align-items-stretch">
+				<!-- <div class="row d-flex"> -->
+					<div class="col-md-6 col-lg-5 d-flex">
+						<div class="img-about img d-flex align-items-stretch">
+							<div class="overlay">
+								<div class="row">
+									<div class="col-sm-6 col-md-5">
+									  <div class="about-img">
+										<img src="images/1773490230870.jpg" class="img-fluid rounded b-shadow-a" alt="">
+									  </div>
+									</div>
+									<!-- Details next to profile image -->
+									<div class="col-sm-6 col-md-7">
+									  <div class="about-info">
+										<p><span class="title-s">Name: </span> <span>Keziah Pendo Mutuku</span></p>
+										<p><span class="title-s">College: </span> <span>Jomo Kenyatta University of Agriculture and Technology</span></p>
+										<p><span class="title-s">Branch: </span> <span>Human Resource Management</span></p>
+										<p><span class="title-s">Address: </span> <span>Kiambu, Kenya</span></p>
+									  </div>
+									</div>
+								  </div>
+
+								<div class="skill-mf">
+									<p class="title-s">Skills</p>
+									<span>Ms office</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>organizational skills</span> <span class="pull-right">75%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>planning skills</span> <span class="pull-right">95%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 90%" ariavaluenow="90" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>collaboration</span> <span class="pull-right">85%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+
+									<span>team coordination</span> <span class="pull-right">80%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+									
+									<span>leadership skills</span> <span class="pull-right">80%</span>
+									<div class="progress">
+										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
+											aria-valuemax="100"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					
+					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+						<div class="row justify-content-start pb-3">
+							<div class="col-md-12 heading-section ftco-animate">
+								
+								<h1 class="big">About</h1>
+								<h2 class="mb-4">About Me</h2>
+								
+								<p>I am a 3rd year student pursuing a Bachelor of Human Resource management.</p>
+
+								<p> I have developed a strong intresting in key areas of human resource including employee relations talent development and organizational leadership.
+									
+									<br>- Through my coursework and pratical experience i have gained foundational knowledge in recruitment process,conflict management and work ethics.</br>
+									- my involvement in volunteer work has strengthen my empathy in communication skills and that ability to handle sensitive situations with professionalisim and confidentiality<br>
+									- I am deeply comitted to personal growth and making a positive impact in the society </p>
+									
+									I value integrity teamwork and execellence. Always enthusiastic to learn something new. I believe in never giving up.</p>
+								<ul class="about-info mt-4 px-md-0 px-2">
+									<!-- <li class="d-flex"><span>Profile:</span> <span>Data Science &amp; Analytics</span></li> -->
+									<!-- <li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
+									<li class="d-flex"><span>Education:</span> <span>Bachelor of Human Resource Management (Pre-Final Year Student)</span></li>
+									<li class="d-flex"><span>Language:</span> <span>English, swahili</span></li>
+									<!-- <li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp; Tableau</span></li> -->
+									<li class="d-flex"><span>Other Skills:</span> <span>communication skills,problem solving skills,decision making skills,conflict management skills&amp; event planning skills </span></li>
+									<li class="d-flex"><span>Interest:</span> <span>Traveling, Singing, Teaching</span></li>
+									
+								</ul>
+							</div>
+						</div>
+
+
+						<div class="counter-wrap ftco-animate d-flex mt-md-3">
+							<div class="text">
+								<p class="mb-4">
+									<span class="number" data-number="9">0</span> <span>+</span>
+									<span>&nbsp; Projects completed</span>
+								</p>
+								<p><a href="https://www.linkedin.com/in/keziahpendo/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BRCNT54iSSSa7u090T6MMDw%3D%3D" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+    </section>
+
+
+
+	
+    <section class="ftco-section ftco-no-pb" id="resume-section">
+    	<div class="container">
+    		<div class="row justify-content-center pb-5">
+          <div class="col-md-10 heading-section text-center ftco-animate">
+          	<h1 class="big big-2">Resume</h1>
+            <h2 class="mb-4">Resume</h2>
+            <!-- <p>Seasoned Senior Data Analyst with 5+ years of experience driving business strategies through data-driven insights. Proven expertise in data science, statistical analysis, machine learning algorithms and project management.</p> -->
+          </div>
+        </div>
+
+		<div class="row">
+			<h1 class="big-4">Experience</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+		<div class="row">
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">2025 - 2026</span>
+						<h2>Jomo Kenyatta Human Resource Student Association</h2>
+						<span class="position">Finance head</span>
+						<!-- <p class="mt-4">Merkle, a leading CXM and media company with over 10K+ professionals globally. It's a part of Dentsu International.  -->
+							<ul>
+								<li>Developing annual budgets and forecasting financial requirements for various JKHRSA activities, such as seminars, workshops, and career days
+									.</li>
+								<li> Overseeing all activities involving money, including handling cash and bank accounts, and ensuring transparency in all transactions.
+									.</li>
+								<li> Preparing regular financial reports to present to the student leadership team and members, detailing income and expenditures..</li>
+								<!-- <li>Coordinate sponsor-related activities such as logo placement, branding opportunities,
+										and acknowledgment during program events.</li> -->
+								<li>Providing financial perspectives in coordination discussions to assist the executive team with decision-makin.</li>
+							</ul>
+						</p>
+					</div>
+
+				</div>
+
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
+						<span class="date">April 2026-</span>
+						<h2>Jomo Kenyatta Human Resource Student Association</h2>
+						<span class="position">Chairperson</span>
+						<!-- <p class="mt-4">iQuanti is a data-driven digital marketing analytics and solutions company, helps top 100 global brands.  -->
+							<ul>
+								<li> Leading the JKHRSA Anniversary and Succession events, which highlight the growth and impact of the association.</li>
+								<li>Managing the transition of power, including organizing elections or succession ceremonies to ensure the continuity of the association's leadership.</li>
+								<li>Fosteringa vibrant community for human resource students, facilitating opportunities for networking, workshops, and career development..</li>
+								<li>Establishing partnerships with other student organizations and industry professionals to enhance the learning experience.</li>
+								<li> Leading the executive team (including the Deputy President, Secretary General, and Finance Secretary) and oversees the delegation of tasks..</li>
+								<li>Planning, setting agendas, and presiding over committee meetings to ensure discussions are orderly, productive, and focused on key issues..</li>
+							</ul>
+						</p>
+					</div>
+
+				</div>
+			</div>
+
+		<br>
+		<br>
+
+		<div class="row">
+			<h1 class="big-4">Education</h1>
+			<div class="underline"></div>
+		</div>
+		<br>
+		
+			<div class="row">
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2023-Present</span>
+    					<h2>Bachelor of Human Resource Management</h2>
+    					<span class="position">Jomo Kenyatta University of Science and Technology, Kiambu</span>
+    					<p class="mt-4">CGPA: 8.70</p>
+    				</div>
+    			</div>
+
+    			<div class="col-md-6">
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2019-2022</span>
+    					<h2>High School</h2>
+    					<span class="position">Apolistic Carmel Girls'secondary School</span>
+    					<p class="mt-4">Grade: B- </p>
+    				</div>
+				</div>
+
+				<div class="col-md-6"></div>
+    				<div class="resume-wrap ftco-animate">
+    					<span class="date">2011-2018</span>
+    					<h2> Primary Education</h2>
+    					<span class="position">Doonholm primary school</span>
+    					<p class="mt-4">Grade: 338 marks</p>
+    				</div>
+				</div>
+
+    		</div>
+
+    		<!-- <div class="row justify-content-center mt-5">
+    			<div class="col-md-6 text-center ftco-animate">
+    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    			</div>
+    		</div> -->
+    	</div>
+    </section>
+
+   
+
+    <section class="ftco-section" id="project-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 pb-5">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Projects</h1>
+            <h2 class="mb-4">Projects</h2>
+            <p>JKHRSA Projects</p>
+          </div>
+        </div>
+        <div class="row d-flex">
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry justify-content-end">
+              <a href="https://www.linkedin.com/posts/keziahpendo_greenhr-humanresourceleadership-sustainability-activity-7438557190933766144-w8BL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY" class="block-20 zoom-effect" style="background-image: url('images/1773490231891.jpg');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://www.linkedin.com/posts/keziahpendo_greenhr-humanresourceleadership-sustainability-activity-7438557190933766144-w8BL?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY">Tree planting</a></h3>
+                <p>, I had the privilege of participating in a tree planting initiative organized by the JKUAT Human Resource Students Association under the Green HR Hub.
+What initially seemed like a simple environmental activity slowly turned into a powerful reflection on the very essence of the Human Resource profession.
+As gently placed a seedling into the soil, it struck me how similar this moment was to what HR practitioners do every day. In HR, we plant seeds too—seeds of potential, growth, culture, and leadership within people and organizations.
+Just like a young tree, people thrive when they are placed in the right environment, supported with care, and given the space to grow. And perhaps that is the quiet responsibility of HR: to cultivate workplaces where individuals are not only productive, but also valued, nurtured, and empowered.
+The energy, collaboration, and shared purpose I witnessed yesterday reminded me that the future of HR must extend beyond boardrooms and policies. It must also embrace sustainability, social responsibility, and a genuine commitment to people and the environments they live in.
+Walking away from the activity, I felt inspired—not just by the trees we planted, but by the reminder that meaningful change often begins with small, intentional acts.
+And perhaps that is what leadership in HR truly means: planting seeds today for the forests of tomorrow. 🌍</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry justify-content-end">
+              <a href="https://www.linkedin.com/posts/keziahpendo_yesterday-i-had-the-privilege-of-attending-activity-7380202457911418880-AM5W?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY" class="block-20 zoom-effect" style="background-image: url('images/1759577371965.jpg');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://www.linkedin.com/posts/keziahpendo_yesterday-i-had-the-privilege-of-attending-activity-7380202457911418880-AM5W?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY">Odoo Imerssion Event</a></h3>
+                <p> I had the privilege of attending the Odoo Immersion Event, co-hosted by Odoo and AIESEC — and I can honestly say it was one of the most exciting learning experiences I’ve had.
+
+The day started with an exclusive tour of Odoo, where we got a behind-the-scenes look at how their systems and culture work hand in hand. The staff were incredibly warm and welcoming, and it was inspiring to see firsthand how a strong work culture fuels innovation.
+
+Then came the real fun — we got hands-on and actually built a database using Odoo. That’s when it clicked for me: the Odoo database isn’t just a tool for big companies, it’s user-friendly, affordable, always up to date, and practical enough for students too. Whether it’s managing projects, handling sales, or learning how businesses run, Odoo really makes it all feel accessible.
+
+To wrap up the day, we had a competition filled with energy and teamwork. I’m beyond excited to share that I took home 2nd place! 🥈 A proud moment that made the whole experience even more memorable.
+
+A heartfelt thank you to both Odoo and AIESEC for creating such an impactful event, and to the amazing Odoo staff who made us feel at home while showing us the power of their platform and their culture..</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 d-flex ftco-animate">
+          	<div class="blog-entry">
+              <a href="https://www.linkedin.com/posts/jkuat-human-resource-students-association_the-jkuat-human-resource-students-association-ugcPost-7309600889839742976-X4Bw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY" class="block-20 zoom-effect" style="background-image: url('images/1742735816362.jpg');">
+              </a>
+              <div class="text mt-3 float-right d-block">
+
+                <h3 class="heading"><a href="https://www.linkedin.com/posts/jkuat-human-resource-students-association_the-jkuat-human-resource-students-association-ugcPost-7309600889839742976-X4Bw?utm_source=share&utm_medium=member_desktop&rcm=ACoAAGEA610BqD0qH-oJstYhugeWKN8_6TRU1IY">Human resource career summit</a></h3>
+The JKUAT HUMAN RESOURCE STUDENTS ASSOCIATION (JKHRSA) hosted a Human Resource Career Summit on March 19, 2025, under the theme "Alumni Insights for Professional Growth." The event featured esteemed JKUAT alumni who shared their industry experiences, offering valuable guidance to students as they navigate their career paths.
+
+.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+	<br>
+		<!-- added justify-content-center to center align the last two projects -->
+		<!-- <div class="row d-flex justify-content-center">  
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main">Sales Forecast- Time Series Forecasting</a></h3>
+				  <p>Used multiple machine learning models to forecast sales (retail store) and performed time series analysis.</p>
+				</div>
+			  </div>
+			</div>
+			<div class="col-md-4 d-flex ftco-animate">
+				<div class="blog-entry justify-content-end">
+				<a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
+				</a>
+				<div class="text mt-3 float-right d-block">
+  
+				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb">Customer Segmentation using clustering model</a></h3>
+				  <p>Developed a ML model to give various recommendations of financial products &amp; services on target customer groups.</p>
+				</div>
+			  </div>
+			</div>
+		 </div> -->
+	  </div>
+    </section>
+
+	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="container">
+		<div class="row d-md-flex align-items-center">
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="5">0</strong>
+                <span>Achievements</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="9">0</strong>
+                <span>Projects</span>
+              </div>
+            </div>
+          </div>
+          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="1000">0</strong>
+                <span>Mentored Students</span>
+              </div>
+            </div>
+          </div> -->
+          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
+            <div class="block-18">
+              <div class="text">
+                <strong class="number" data-number="500">0</strong>
+                <span>Cups of coffee</span>
+              </div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+	
+	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
+			<!-- <div class="container"> -->
+				<div class="row justify-content-center">
+					<div class="col-md-7 ftco-animate text-center">
+						<h2>More projects on<span> linkeidn </span> </h2>
+						<div class="heading"> <h4> Would love to explore &amp;  learn about new things </h4>
+						<br>
+						<p><a href="https://www.linkedin.com/in/keziahpendo/" class="btn btn-primary py-3 px-5">LinkedIn</a></p>
+						</div>
+					</div>
+				</div>
+			<!-- </div> -->
+		</div>
+	</section>
+
+
+
+    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+      <div class="container">
+      	<div class="row justify-content-center mb-5 pb-3">
+          <div class="col-md-7 heading-section text-center ftco-animate">
+            <h1 class="big big-2">Contact</h1>
+            <h2 class="mb-4">Contact Me</h2>
+            <p>Below are the details to reach out to me!</p>
+          </div>
+        </div>
+
+        <div class="row d-flex contact-info mb-5">
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-map-signs"></span>
+          		</div>
+          		<h3 class="mb-4">Address</h3>
+	            <p>Kiambu, Kenya</p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-linkedin"></span>
+          		</div>
+          		<h3 class="mb-4">LinkedIn</h3>
+	            <p><a href="https://www.linkedin.com/in/keziahpendo/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BRCNT54iSSSa7u090T6MMDw%3D%3D">Keziah Pendo</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-paper-plane"></span>
+          		</div>
+          		<h3 class="mb-4">Email Address</h3>
+	            <p><a href="mailto:keziahpendo73@gmail.com">keziahpendo73@gmail.com</a></p>
+	          </div>
+          </div>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+          	<div class="align-self-stretch box p-4 text-center">
+          		<div class="icon d-flex align-items-center justify-content-center">
+          			<span class="icon-globe"></span>
+          		</div>
+          		<h3 class="mb-4">Download Resume</h3>
+	            <p><a href="#">resumelink</a></p>
+	          </div>
+          </div>
+
+		  <div class="container">
+			<br>
+			<br>
+			<!-- <div class="row justify-content-center">
+				<div class="col-md-7 ftco-animate text-center">
+					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
+				</div>
+			</div> -->
+				<br>
+					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+					  <li class="ftco-animate normal-txt">Find me on  </li>
+					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
+					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/keziahpendo/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bo5MpS27TTi2qx32FITAsSw%3D%3D"><span class="icon-linkedin"></span></a></li>  
+					  <li class="ftco-animate"><a href="https://www.instagram.com/pendo.ski?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><span class="icon-instagram"></span></a></li>
+					  <li class="ftco-animate"><a href="mailto:keziahpendo73@gmail.com"><span class="icon-paper-plane"></span></a></li>
+					<li class="ftco-animate"><a href="https://wa.me/+254735601517"><span class="icon-whatsapp"></span></a></li>
+
+					</ul>
+				<br>
+		   </div>
+   </div>
+ </section>
+
+
+  
+	
+    <footer class="ftco-footer ftco-section">
+		<div class="container">
+		  <div class="row">
+			<div class="col-md-12 text-center">
+  
+			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
+	<!-- Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a> -->
+	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
+			</div>
+		  </div>
+		</div>
+	  </footer>
+
+
+  <!-- loader -->
+  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/jquery-migrate-3.0.1.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.easing.1.3.js"></script>
+  <script src="js/jquery.waypoints.min.js"></script>
+  <script src="js/jquery.stellar.min.js"></script>
+  <script src="js/owl.carousel.min.js"></script>
+  <script src="js/jquery.magnific-popup.min.js"></script>
+  <script src="js/aos.js"></script>
+  <script src="js/jquery.animateNumber.min.js"></script>
+  <script src="js/scrollax.min.js"></script>
+  
+  <script src="js/main.js"></script>
+    
+  </body>
+</html>
